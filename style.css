@@ -1,7 +1,13 @@
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
-    scroll-behavior:smooth;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -9,14 +15,19 @@ body {
     background: #f5f7fa;
     line-height: 1.6;
 }
+
 img {
+    display: block;
     max-width: 100%;
     height: auto;
 }
 
-main {
-    width: min(92%, 900px);
-    margin: 0 auto;
+.container {
+    width: min(100% - 32px, 960px);
+    margin-inline: auto;
+}
+
+main.container {
     padding: 2rem 0 3rem;
 }
 
@@ -26,67 +37,105 @@ h3 {
     color: #c00000;
     line-height: 1.2;
 }
+
 h1 {
-    font-size: 2rem;
-    margin-bottom: 0.5rem;
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+    margin: 0 0 0.5rem;
 }
+
 h2 {
     margin-top: 2rem;
     margin-bottom: 0.75rem;
 }
+
 p {
     margin-top: 0;
 }
 
 header {
     background: #640000;
-    color: white;
-    padding: 2rem 4%;
+    color: #ffffff;
+    padding: 2rem 0;
 }
+
 header h1 {
-    color: white;
+    color: #ffffff;
 }
-nav {
-    background: white;
-    padding: 0.75rem 4%;
-    border-bottom: 1px solid #dbe2ea;
+
+.nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    align-items: center;
+    background: #ffffff;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #dbe2ea;
 }
-nav a {
+
+.nav-list a {
     color: #c00000;
     font-weight: 700;
     text-decoration: none;
-    margin-right: 1rem;
 }
-nav a:hover {
+
+.nav-list a:hover {
     text-decoration: underline;
 }
-footer {
-    background: #e9eef5;
-    padding: 1.25rem 4%;
+
+.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 .card {
-    background: white;
+    flex: 1 1 260px;
+    background: #ffffff;
     border: 1px solid #dbe2ea;
     border-radius: 10px;
     padding: 1.25rem;
-    margin-bottom: 1rem;
+}
+
+figure {
+    margin: 0 0 1rem;
+}
+
+figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #4b5563;
 }
 
 section p {
     color: #374151;
 }
+
 .highlight {
     color: #0b6b3a;
 }
+
 #tentang p {
     color: #8b1e3f;
 }
 
 .note {
-    border-left: 4px solid #8b1e3f;
+    border-left: 4px solid #c07a00;
 }
 
-.note {
-    border-left-color: #c07a00;
+footer {
+    background: #e9eef5;
+    padding: 1.25rem 0;
+}
+
+@media (max-width: 640px) {
+    header {
+        padding: 1.5rem 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
 }
