@@ -97,6 +97,75 @@ header h1 {
     padding: 1.25rem;
 }
 
+.registration-card {
+    margin-top: 2rem;
+    background: #ffffff;
+    border: 1px solid #dbe2ea;
+    border-radius: 10px;
+    padding: 1.25rem;
+}
+
+#seatForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+#seatForm label {
+    flex: 1 1 100%;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+#seatRequest {
+    flex: 1 1 180px;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid #9ca3af;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+#seatForm button {
+    padding: 0.65rem 1.2rem;
+    border: 0;
+    border-radius: 8px;
+    background: #640000;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#seatForm button:hover {
+    background: #8b1e3f;
+}
+
+.status {
+    margin: 0;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid currentColor;
+}
+
+.status.neutral {
+    opacity: 0.85;
+    color: #374151;
+    background: #f3f4f6;
+}
+
+.status.success {
+    font-weight: 700;
+    color: #0b6b3a;
+    background: #ecfdf5;
+}
+
+.status.error {
+    font-weight: 700;
+    color: #c00000;
+    background: #fef2f2;
+}
+
 figure {
     margin: 0 0 1rem;
 }
